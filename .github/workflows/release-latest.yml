@@ -25,7 +25,7 @@ jobs:
     steps:
       - name: Get Target Info
         id: target
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           script: |
             const buildIdInput = context.payload.inputs ? context.payload.inputs.build_id : '';
