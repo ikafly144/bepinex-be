@@ -113,7 +113,7 @@ jobs:
 
       - name: Checkout BepInEx/BepInEx
         if: steps.target.outputs.should_build == 'true'
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: BepInEx/BepInEx
           ref: ${{ steps.target.outputs.target_sha }}
