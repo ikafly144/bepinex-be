@@ -126,7 +126,7 @@ jobs:
           short_hash=$(git rev-parse --short HEAD)
           echo "sha_short=$short_hash" >> $GITHUB_OUTPUT
 
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/setup-dotnet@v6
         if: steps.target.outputs.should_build == 'true'
         with:
           dotnet-version: "8.0.x"
