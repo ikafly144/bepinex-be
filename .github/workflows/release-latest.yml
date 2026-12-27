@@ -152,7 +152,7 @@ jobs:
 
       - name: Publish Release
         if: steps.target.outputs.should_build == 'true'
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: v${{ env.TAG_VERSION }}-be.${{ steps.target.outputs.build_id }}
           name: BepInEx Bleeding Edge Build ${{ steps.target.outputs.build_id }}
